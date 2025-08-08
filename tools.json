@@ -1,0 +1,183 @@
+{
+  "tools": [
+    {
+      "name": "getSObjectMetadata",
+      "description": "GET /sobjects/{sObject}",
+      "method": "GET",
+      "endpoint": "/sobjects/{sObject}",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "sObject": {
+            "type": "string",
+            "description": ""
+          }
+        },
+        "required": [
+          "sObject"
+        ]
+      },
+      "tags": [
+        "salesforce"
+      ]
+    },
+    {
+      "name": "createSObject",
+      "description": "POST /sobjects/{sObject}",
+      "method": "POST",
+      "endpoint": "/sobjects/{sObject}",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "Content-Type": {
+            "type": "string",
+            "description": "An optional header, which can only be used with POST, specifying the format for the request and response. Possible choices are: Content-Type: application/json Content-Type: application/xml"
+          },
+          "sObject": {
+            "type": "string",
+            "description": ""
+          }
+        },
+        "required": [
+          "sObject"
+        ]
+      },
+      "tags": [
+        "salesforce"
+      ]
+    },
+    {
+      "name": "getSObject",
+      "description": "GET /sobjects/{sObject}/{id}",
+      "method": "GET",
+      "endpoint": "/sobjects/{sObject}/{id}",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "sObject": {
+            "type": "string",
+            "description": ""
+          },
+          "id": {
+            "type": "string",
+            "description": "The identifier of the object. For example, 001R0000005hDFYIA2. A required path parameter for all methods (GET, PATCH, and DELETE)."
+          },
+          "fields": {
+            "type": "string",
+            "description": "A comma-delimited list of fields to get values for. For example, ?fields=name,description,numberofemployees,industry. An optional query parameter that can only be used with GET."
+          },
+          "If-Modified-Since": {
+            "type": "string",
+            "description": "An optional header specifying a date and time. The request returns records that have been modified after that date and time. The format is EEE, dd MMM yyyy HH:mm:ss z For example: If-Modified-Since: Mon, 30 Nov 2020 08:34:54 MST."
+          },
+          "If-Unmodified-Since": {
+            "type": "string",
+            "description": "An optional header specifying a date and time. The request returns records that have not been modified after that date and time. The format is EEE, dd MMM yyyy HH:mm:ss z For example: If-Unmodified-Since: Mon, 30 Nov 2020 08:34:54 MST."
+          },
+          "If-Match": {
+            "type": "string",
+            "description": "An optional header specifying a comma-delimited list of one or more ETags. This only has an effect when used with Account objects. The request is only processed if the Account\u2019s ETag matches one of the ETags in the list. For example: If-Match: \"94C83JSreaVMGpL+lUzv8Dr3inI0kCvuKATVJcTuApA=--gzip\", \"ddpAdaTHz+GcV35e7NLJ9iKD3XXVqAzXT1Sl2ykkP7g=--gzip\"."
+          },
+          "If-None-Match": {
+            "type": "string",
+            "description": "An optional header specifying a comma-delimited list of one or more ETags. This only has an effect when used with Account objects. The request is only processed if the Account\u2019s ETag does not match one of the ETags in the list. For example: If-None-Match: \"94C83JSreaVMGpL+lUzv8Dr3inI0kCvuKATVJcTuApA=--gzip\", \"ddpAdaTHz+GcV35e7NLJ9iKD3XXVqAzXT1Sl2ykkP7g=--gzip\"."
+          }
+        },
+        "required": [
+          "sObject",
+          "id"
+        ]
+      },
+      "tags": [
+        "salesforce"
+      ]
+    },
+    {
+      "name": "deleteSObject",
+      "description": "DELETE /sobjects/{sObject}/{id}",
+      "method": "DELETE",
+      "endpoint": "/sobjects/{sObject}/{id}",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "sObject": {
+            "type": "string",
+            "description": ""
+          },
+          "id": {
+            "type": "string",
+            "description": "The identifier of the object. For example, 001R0000005hDFYIA2. A required path parameter for all methods (GET, PATCH, and DELETE)."
+          }
+        },
+        "required": [
+          "sObject",
+          "id"
+        ]
+      },
+      "tags": [
+        "salesforce"
+      ]
+    },
+    {
+      "name": "updateSObject",
+      "description": "PATCH /sobjects/{sObject}/{id}",
+      "method": "PATCH",
+      "endpoint": "/sobjects/{sObject}/{id}",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "sObject": {
+            "type": "string",
+            "description": ""
+          },
+          "id": {
+            "type": "string",
+            "description": "The identifier of the object. For example, 001R0000005hDFYIA2. A required path parameter for all methods (GET, PATCH, and DELETE)."
+          },
+          "Content-Type": {
+            "type": "string",
+            "description": "An optional header, which can only be used with PATCH, specifying the format for the request and response. Possible choices are: Content-Type: application/json Content-Type: application/xml"
+          }
+        },
+        "required": [
+          "sObject",
+          "id"
+        ]
+      },
+      "tags": [
+        "salesforce"
+      ]
+    },
+    {
+      "name": "getBlobField",
+      "description": "GET /sobjects/{sObject}/{id}/{blobField}",
+      "method": "GET",
+      "endpoint": "/sobjects/{sObject}/{id}/{blobField}",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "sObject": {
+            "type": "string",
+            "description": ""
+          },
+          "id": {
+            "type": "string",
+            "description": ""
+          },
+          "blobField": {
+            "type": "string",
+            "description": ""
+          }
+        },
+        "required": [
+          "sObject",
+          "id",
+          "blobField"
+        ]
+      },
+      "tags": [
+        "salesforce"
+      ]
+    }
+  ]
+}
