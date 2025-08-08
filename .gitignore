@@ -1,0 +1,5 @@
+.env
+*.pem
+Salesforce.py
+Test Files/test.py
+mcp_log.jsonl
